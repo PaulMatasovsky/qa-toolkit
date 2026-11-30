@@ -1,8 +1,8 @@
 # QA Toolkit
 
-**Project status:** **In Progress** · **Activity:** Active 
+**Project status:** **In Progress** · **Activity:** Paused
 
-I put this toolkit together in July 2026 to learn how to plan and document manual QA tests. In November 2026 I added checklists for data migrations, for my Practice Data Migration project. I postponed the planned audit while my portfolio website was rebuilt and then redesigned. With Website 2.5 now published, that audit is the next step.
+I put this toolkit together in July 2026 to learn how to plan and document manual QA tests. In November 2026 I added checklists for data migrations, for my Practice Data Migration project. I postponed the planned audit while my portfolio website was rebuilt and then redesigned. With Website 2.5 now published, that audit is the next step; it is paused while I focus on my Practice Data Migration project.
 
 These are still draft resources and examples. I haven't run any of the tests or verified any results.
 
