@@ -1,10 +1,12 @@
 # QA Toolkit
 
-**Project status:** **In Progress** · **Activity:** Paused
+**Project status:** **In Progress** · **Activity:** Active
 
-I put this toolkit together in July 2026 to learn how to plan and document manual QA tests. In November 2026 I added checklists for data migrations, for my Practice Data Migration project. I postponed the planned audit while my portfolio website was rebuilt and then redesigned. With Website 2.5 now published, that audit is the next step; it is paused while I focus on my Practice Data Migration project.
+I put this toolkit together in July 2026 to learn how to plan and document manual QA tests. In November 2026 I added checklists for data migrations, for my Practice Data Migration project.
 
-These are still draft resources and examples. I haven't run any of the tests or verified any results.
+After the Website 2.5 redesign, I ran the smoke and regression checklists on my portfolio website. They found two accessibility bugs: no visible keyboard focus, and a current page menu link that failed WCAG AA contrast. Both are fixed. I wrote a bug report for each and I'm logging them as practice tickets in ServiceNow. See the [test run](Test-Runs/Portfolio-Website-2.5/).
+
+The data migration checklists haven't been run yet.
 
 ## What's Included
 
@@ -20,6 +22,7 @@ These are still draft resources and examples. I haven't run any of the tests or 
 | | [Website-Regression-Test.md](Checklists/Website-Regression-Test.md) | Run 33 checks after a redesign or update, including accessibility and WordPress |
 | | [Data-Migration-Smoke-Test.md](Checklists/Data-Migration-Smoke-Test.md) | Run 12 quick checks after every data load, before anyone relies on it |
 | | [Data-Migration-Validation.md](Checklists/Data-Migration-Validation.md) | Run 32 checks on mapping, formats, duplicates, relationships, and reconciliation before sign-off |
+| [Test-Runs](Test-Runs/) | [Portfolio-Website-2.5](Test-Runs/Portfolio-Website-2.5/) | See the results and bugs from my first real test run |
 | [Reference](Reference/) | [Testing-Types.md](Reference/Testing-Types.md) | Choose testing types and test design techniques |
 | | [Severity-vs-Priority.md](Reference/Severity-vs-Priority.md) | Rate how bad a bug is and how soon to fix it |
 | | [Bug-Report-Examples.md](Reference/Bug-Report-Examples.md) | Compare a weak and a strong bug report |
@@ -29,11 +32,11 @@ Everything is plain Markdown. It reads well on GitHub and opens in any text edit
 
 ## Quick Start
 
-**Next step:** Carry out a small, documented audit of my portfolio website now that Website 2.5 is published. Every page changed in the redesign, which makes it a good first test.
+**Next step:** Close the two ServiceNow tickets once they are logged.
 
 ## AI Transparency
 
-This is an **AI-led** project. I set the goal, scope, and structure, and I review the changes. AI drafted the templates, checklists, and reference notes and helped revise them. Review each file and adapt it to your project before you rely on it.
+This is an **AI-led** project. I set the goal, scope, and structure, and I review the changes. AI drafted the templates, checklists, and reference notes and helped revise them. I ran the website test myself; AI helped fix the bugs it found. Review each file and adapt it to your project before you rely on it.
 
 ## Contributing
 
