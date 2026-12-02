@@ -1,10 +1,10 @@
 # QA Toolkit
 
-**Project status:** **In Progress** · **Activity:** Active
+**Project status:** **In Progress** · **Activity:** Paused
 
 I put this toolkit together in July 2026 to learn how to plan and document manual QA tests. In November 2026 I added checklists for data migrations, for my Practice Data Migration project.
 
-After the Website 2.5 redesign, I ran the smoke and regression checklists on my portfolio website. They found two accessibility bugs: no visible keyboard focus, and a current page menu link that failed WCAG AA contrast. Both are fixed and retested. I wrote a bug report for each, and I logged one of them in ServiceNow as a practice ticket and marked it resolved. See the [test run](Test-Runs/Portfolio-Website-2.5/).
+After the Website 2.5 redesign, I ran the smoke and regression checklists on my portfolio website. They found two accessibility bugs: no visible keyboard focus, and a current page menu link that failed WCAG AA contrast. Both are fixed and retested. I wrote a bug report for each, and I logged them in ServiceNow as one practice incident (INC0010002) and marked it resolved. See the [test run](Test-Runs/Portfolio-Website-2.5/).
 
 The data migration checklists haven't been run yet.
 
@@ -32,7 +32,7 @@ Everything is plain Markdown. It reads well on GitHub and opens in any text edit
 
 ## Quick Start
 
-**Next step:** CONFIRM: next step (the ServiceNow ticket is resolved).
+**Next step:** Keep practicing with the checklists and add more tests over time.
 
 ## AI Transparency
 

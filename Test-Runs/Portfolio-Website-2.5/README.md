@@ -21,8 +21,8 @@ The N/A items are site search and sign-in checks (the site has neither), and the
 
 | Bug | Found by | Severity / priority | Problem | Status |
 |---|---|---|---|---|
-| [BUG-001](https://github.com/PaulMatasovsky/paul-portfolio-website/blob/main/Projects/QA_Audits/Portfolio_Site/Bugs/BUG-001.md) | SMK-12, REG-20 | Low / P4 | No visible focus outline. Tabbing moved through the links, but nothing on the page showed which one was selected. | Fixed and retested |
-| [BUG-002](https://github.com/PaulMatasovsky/paul-portfolio-website/blob/main/Projects/QA_Audits/Portfolio_Site/Bugs/BUG-002.md) | REG-21 | High / P1 | The current page link in the menu was white on the cream background (1.06:1). WCAG AA needs 4.5:1. | Fixed and retested |
+| [BUG-001](https://github.com/PaulMatasovsky/paul-portfolio-website/blob/main/Projects/QA_Audits/Portfolio_Site/Bugs/BUG-001.md) | SMK-12, REG-20 | Low / P4 | No visible focus outline. Tabbing moved through the links, but nothing on the page showed which one was selected. | Fixed and retested, INC0010002 resolved |
+| [BUG-002](https://github.com/PaulMatasovsky/paul-portfolio-website/blob/main/Projects/QA_Audits/Portfolio_Site/Bugs/BUG-002.md) | REG-21 | High / P1 | The current page link in the menu was white on the cream background (1.06:1). WCAG AA needs 4.5:1. | Fixed and retested, INC0010002 resolved |
 
 ## Fixes
 
@@ -44,7 +44,7 @@ This was a self-check with a browser and code, not a screen reader test or an ou
 
 ## Tickets
 
-I logged one of the two bugs in ServiceNow as a practice ticket and marked it resolved.
+I logged both bugs in ServiceNow as one practice incident, INC0010002, because together they kept the site from passing the accessibility checks in the smoke and regression tests. The incident is resolved.
 
 ## AI transparency
 
