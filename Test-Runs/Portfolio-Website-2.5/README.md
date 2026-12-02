@@ -12,8 +12,8 @@ The completed checklists and bug reports are in my portfolio website repository,
 
 | Checklist | Checks | Pass | Fail | N/A | Completed checklist |
 |---|---|---|---|---|---|
-| [Website-Smoke-Test.md](../../Checklists/Website-Smoke-Test.md) | 16 | 15 | 1 | 0 | [Smoke_Test](https://github.com/PaulMatasovsky/paul-portfolio-website/blob/main/Projects/QA_Audits/Portfolio_Site/Smoke_Test) |
-| [Website-Regression-Test.md](../../Checklists/Website-Regression-Test.md) | 33 | 26 | 2 | 5 | [Regression_Test](https://github.com/PaulMatasovsky/paul-portfolio-website/blob/main/Projects/QA_Audits/Portfolio_Site/Regression_Test) |
+| [Website-Smoke-Test.md](../../Checklists/Website-Smoke-Test.md) | 16 | 15 | 1 | 0 | [Smoke_Test.md](https://github.com/PaulMatasovsky/paul-portfolio-website/blob/main/Projects/QA_Audits/Portfolio_Site/Smoke_Test.md) |
+| [Website-Regression-Test.md](../../Checklists/Website-Regression-Test.md) | 33 | 26 | 2 | 5 | [Regression_Test.md](https://github.com/PaulMatasovsky/paul-portfolio-website/blob/main/Projects/QA_Audits/Portfolio_Site/Regression_Test.md) |
 
 The N/A items are site search and sign-in checks (the site has neither), and the signed-out cache check.
 
